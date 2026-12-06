@@ -13,7 +13,7 @@ brew tap vamsiramakrishnan/tap
 # Install Branchyard
 brew install vamsiramakrishnan/tap/branchyard
 
-# Install AIPlex (available once v0.1.0 is published)
+# Install AIPlex
 brew install vamsiramakrishnan/tap/aiplex
 ```
 
