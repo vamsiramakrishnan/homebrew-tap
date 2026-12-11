@@ -2,7 +2,7 @@
 class Aiplex < Formula
   desc "Connect agents, models, tools and coding harnesses (single binary: CLI, API server, local dev stack, Console, MCP)"
   homepage "https://github.com/vamsiramakrishnan/aiplex"
-  version "0.5.0"
+  version "0.6.0"
   license "Apache-2.0"
 
   livecheck do
@@ -12,21 +12,21 @@ class Aiplex < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.5.0/aiplex_0.5.0_darwin_arm64.tar.gz"
-      sha256 "75af30b101aa41a7a9fd8243ca32cee9961a0accccdf0d4ed797c5922c0fb16f"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.6.0/aiplex_0.6.0_darwin_arm64.tar.gz"
+      sha256 "8bcb97cb732fd11ed9abf05834b518c67c9920df17cfc7cc2a028920a42b5c37"
     else
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.5.0/aiplex_0.5.0_darwin_amd64.tar.gz"
-      sha256 "acbedb00e862dbdf4c56d60f1c226f229841f6498308efd293ed2b99a17f96dc"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.6.0/aiplex_0.6.0_darwin_amd64.tar.gz"
+      sha256 "074b208ee66ab2d2bac5899c2e85fba80f0cf8eef08e4b5f4ba5b2a50702cf8d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.5.0/aiplex_0.5.0_linux_arm64.tar.gz"
-      sha256 "0598536a778462956107571da168e3da6af69de917fc19d6cc5f5f0e39b25027"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.6.0/aiplex_0.6.0_linux_arm64.tar.gz"
+      sha256 "fe638bf62f3380ff26a445a274dd9f33babca3347cf139ac944ed2c91d10ec48"
     else
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.5.0/aiplex_0.5.0_linux_amd64.tar.gz"
-      sha256 "1d8a661c45d5c85cfd7dee28976e66c9f1b99ec77ff86ca99ff8a812778178d7"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v0.6.0/aiplex_0.6.0_linux_amd64.tar.gz"
+      sha256 "ced1c6e1bc75556e61d49bb14361867e37244ade3ced563ee9c0c6e44267f296"
     end
   end
 
