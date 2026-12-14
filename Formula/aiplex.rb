@@ -1,8 +1,8 @@
 # Generated from release checksums.txt by tools/homebrew_formula.py.
 class Aiplex < Formula
-  desc "Connect agents, models, tools and coding harnesses (single binary: CLI, API server, local dev stack, Console, MCP)"
+  desc "Route AI requests, set quotas across providers and track usage"
   homepage "https://github.com/vamsiramakrishnan/aiplex"
-  version "1.2.1"
+  version "1.3.0"
   license "Apache-2.0"
 
   livecheck do
@@ -12,21 +12,21 @@ class Aiplex < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.2.1/aiplex_1.2.1_darwin_arm64.tar.gz"
-      sha256 "4c3679d12dd1b49cfd179f6facce2fc96ddad52dc20b708889557b1d94b76ae0"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.3.0/aiplex_1.3.0_darwin_arm64.tar.gz"
+      sha256 "770dc75f2f1a50a3c39f4e8433a57d913cac5cb01d927a516d7e474c2bf2a0cc"
     else
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.2.1/aiplex_1.2.1_darwin_amd64.tar.gz"
-      sha256 "fd6b899b2a212eada08d5e97459a9fffd3d1bc4d91f560466b4bc7b7005474a7"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.3.0/aiplex_1.3.0_darwin_amd64.tar.gz"
+      sha256 "063febd7e2b3d932729ca7619311443508ed0e1a93e3e35ab52e6f29e9b53e30"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.2.1/aiplex_1.2.1_linux_arm64.tar.gz"
-      sha256 "12211ebe21614e68c05661eccede2cae739db25445182d6e18dff8d6b33fe8ee"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.3.0/aiplex_1.3.0_linux_arm64.tar.gz"
+      sha256 "6dabce476eb5bf85e0ac5031c30188feb7951d5b48d14d36f0524f2eff46017d"
     else
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.2.1/aiplex_1.2.1_linux_amd64.tar.gz"
-      sha256 "37421489473696dcd347f0440bd972312a3bd17fd2f86b43d9c5c571c5cb5125"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v1.3.0/aiplex_1.3.0_linux_amd64.tar.gz"
+      sha256 "30e0720d2d9b9c726dbac375f98feac5f9675f9ecbb608daa409995e33b1a93d"
     end
   end
 
