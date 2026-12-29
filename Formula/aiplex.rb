@@ -2,7 +2,7 @@
 class Aiplex < Formula
   desc "Route AI requests, set quotas across providers and track usage"
   homepage "https://github.com/vamsiramakrishnan/aiplex"
-  version "2.3.0"
+  version "2.3.2"
   license "Apache-2.0"
 
   livecheck do
@@ -12,21 +12,21 @@ class Aiplex < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.0/aiplex_2.3.0_darwin_arm64.tar.gz"
-      sha256 "f5ed63fe17af669dbe13c8020a82fcac24f8ff7c03b5ec31641f668a49ce4da0"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.2/aiplex_2.3.2_darwin_arm64.tar.gz"
+      sha256 "a6789b1426782d2eada03218ffca1996929f87af6d8894da3069aa7f3d7f6810"
     else
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.0/aiplex_2.3.0_darwin_amd64.tar.gz"
-      sha256 "7dd419978ff8c9e43aad57b99b57c3dbc2f65f73591df7cb769e8e3e8ee5577b"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.2/aiplex_2.3.2_darwin_amd64.tar.gz"
+      sha256 "7fd581daf34e7353c10b17c30d874d1e681a3980728c348c5e9ba066ff69d248"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.0/aiplex_2.3.0_linux_arm64.tar.gz"
-      sha256 "599af9531e610d706c421d9981a9a5e7e09bbcb008a34628e303e2f045a70830"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.2/aiplex_2.3.2_linux_arm64.tar.gz"
+      sha256 "a77f5f2dc676cd277a0bbda551ad7333ec5f5b6037d0b8f3361823381c7df2da"
     else
-      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.0/aiplex_2.3.0_linux_amd64.tar.gz"
-      sha256 "45aa315b24fe8ac77b98835454b25c2c8d16de70b330d98045e4ff04fd13e72c"
+      url "https://github.com/vamsiramakrishnan/aiplex/releases/download/v2.3.2/aiplex_2.3.2_linux_amd64.tar.gz"
+      sha256 "48b5a8ba5266821582b266e5d1033b040bc90c52944332f081c7cb3a928cc798"
     end
   end
 
