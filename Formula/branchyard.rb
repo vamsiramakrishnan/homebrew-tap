@@ -2,7 +2,7 @@
 class Branchyard < Formula
   desc "Delegate coding work to agent harnesses on git branches"
   homepage "https://github.com/vamsiramakrishnan/branchyard"
-  version "0.12.0"
+  version "0.12.1"
   license "Apache-2.0"
 
   livecheck do
@@ -10,17 +10,17 @@ class Branchyard < Formula
     strategy :github_latest
   end
 
-  base = "https://github.com/vamsiramakrishnan/branchyard/releases/download/v0.12.0"
+  base = "https://github.com/vamsiramakrishnan/branchyard/releases/download/v0.12.1"
   target = if OS.mac?
     Hardware::CPU.arm? ? "aarch64-apple-darwin" : "x86_64-apple-darwin"
   else
     Hardware::CPU.arm? ? "aarch64-unknown-linux-musl" : "x86_64-unknown-linux-musl"
   end
   checksums = {
-    "aarch64-apple-darwin" => {"branchyard-cli" => "b9ff2dce7bfa35d6ea7552583ace0ed7b5c145665db7cc5040a8df5960f76468", "branchyard-server" => "003248c481450cc920451f3bf1824a9509b093cb733b31fe6b6e0ffa84bc2479", "branchyard-bridge" => "c2f2d85e41c01b808438596a671ec00f4c541fe6028673f978b5a7e772f2bc8e"},
-    "x86_64-apple-darwin" => {"branchyard-cli" => "e7beb016904bde1864f335b8c8daa406af347d9cf9b5b035442227310e29d70d", "branchyard-server" => "1c5c136eea6327ab9e053628462e27bec0730a35a84430a63d39649885ffe6a2", "branchyard-bridge" => "39556b85deb96e01c2902ec5f74976ec6996eb1b8e88d62bb02ec5cd80dadd12"},
-    "aarch64-unknown-linux-musl" => {"branchyard-cli" => "c7df78e339f9c68cc27845d7bb7830f660b3e7741ddc1a73e7d29cf6b9b361d4", "branchyard-server" => "c95d27207cd2d3eea5bfebb3433642e01ca7c4a7e7071d648c5f8910abc79121", "branchyard-bridge" => "5e0188edabb5bd6de36bb4059fa07966f193597cf8afc1d25a3413f8374d7e4e"},
-    "x86_64-unknown-linux-musl" => {"branchyard-cli" => "843a08db81ee9b3b0738381718e11cacce67cf308bccea497b0d44875c2c80d1", "branchyard-server" => "f5634ff11c12e7787b2ad7a2859cfe33d0fdc23edd3f80b4009b81e828680c52", "branchyard-bridge" => "3c17f50deca1f9e445a91490b8964b544856c4dfd824f5b4bffc00ad7e125a47"}
+    "aarch64-apple-darwin" => {"branchyard-cli" => "af46f349b6e8cb19ffa9fc10684969f5318a960e207a4b785887425ad5af4d47", "branchyard-server" => "241967da8c21749a0528efd28c568e1eacf78c9c4f990a69e2dbb680d186ccd2", "branchyard-bridge" => "17d7d59c9e87c30574d62b027342b67f8b852f9ccdce0ae8ce1e8b4923a87d0e"},
+    "x86_64-apple-darwin" => {"branchyard-cli" => "77879c6568e90a3dc0956b75e03d7a0f73e393542198db452991e0eb97510d35", "branchyard-server" => "4517b3dc0ba74dda6343aaffceb413195024e68c649749ec346385e5adf2a39d", "branchyard-bridge" => "e0a34dc366bc2768c5e094cfeec600547fd5bf07630071941f8eb7fc2695ece6"},
+    "aarch64-unknown-linux-musl" => {"branchyard-cli" => "3d15e049134ee35c83fca224c0c6dfb76bec9d93ff0fa2c1e7cf3df182199d35", "branchyard-server" => "bc395fda947256e02987fa0261113530a1a3ab4978867634f74dfc8b97b6d1f7", "branchyard-bridge" => "c58545619f81ee27664cb038255b71f22ab45cc6b6ed6ab3069419a2825a341c"},
+    "x86_64-unknown-linux-musl" => {"branchyard-cli" => "7c6dc9230d3c209dcdf7a2c53337768763c269f90f4a4ded672447028eff5dfb", "branchyard-server" => "806e8258effafaaeec15c374bb80122d395b91d7f6004a30d5c9fe6b29dc011c", "branchyard-bridge" => "a91981cafa88c9944ff5cda03aef1877d316ead42e5b36200b6227a13e5decb9"}
   }
   url "#{base}/branchyard-cli-#{target}.tar.gz"
   sha256 checksums.fetch(target).fetch("branchyard-cli")
